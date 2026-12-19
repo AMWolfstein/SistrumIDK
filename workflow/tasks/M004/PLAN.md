@@ -47,7 +47,7 @@ Mission objective: replace the Sistrum UI with a BitChord-based UI. Current scop
   - Steps: implement the new layout on the existing ArtistDetailsViewModel and repositories; keep playback, shuffle, favorites, ratings, selection, context actions, navigation, metadata and empty/loading/error states; replace the old Artist UI; remove superseded Artist-only components only after verifying zero remaining consumers.
   - Tests: existing Artist tests kept and updated for the new UI; both suites.
   - Acceptance: all existing Artist functionality works; no other screen changed.
-- [ ] T007 — Validation and Artist milestone
+- [x] T007 — Validation and Artist milestone
   - Depends on: T006.
   - Files: `workflow/tasks/M004/evidence/`, installable APK.
   - Steps: verify look against BitChord, layout against Mornye, Light and Dark, all Artist functions; run workflow checks, builds, tests and independent review; test scrolling, rendering and the three modes where possible; build an installable APK; screenshots where possible; final report listing visual and dimensional differences, dependency changes, removed components, blockers.
