@@ -35,7 +35,7 @@ Mission objective: replace the Sistrum UI with a BitChord-based UI. Current scop
   - Steps: implement shared Haze Glass and Blur; implement the three temporary modes (Full Liquid Glass, Lightweight Liquid Glass, Blur Only) with supported Haze APIs and identical layout; temporary selector for testing.
   - Tests: unit tests for mode parameters; both suites.
   - Acceptance: no rendering logic outside the shared module; layout identical across modes.
-- [ ] T005 — Shared UI components
+- [x] T005 — Shared UI components
   - Depends on: T003, T004.
   - Files: shared component files under `ui/components`.
   - Steps: only components the Artist screen needs (glass buttons and controls, background and artwork effects, track rows, album cards, section headers, animations).

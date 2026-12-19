@@ -1,0 +1,246 @@
+{
+  "base": "HEAD",
+  "paths": [
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailArtworkHeader.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailSectionHeader.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailColors.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/ui/components/DetailComponentsTest.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/ui/theme/DetailTokensTest.kt"
+  ],
+  "policy": "Advisory candidates only; reviewer verifies with CGC/compiler/tests; confirmed debt via knowledge command. No score or autofix.",
+  "results": {
+    "kotlin": {
+      "after_count": 362,
+      "before_count": 337,
+      "new": [
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ActionList.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ActionList.kt::9f90633b432cb302",
+          "summary": "Boilerplate block repeated across 2 files (window 7 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ActionList.kt:22, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt:28",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ArtistRow.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ArtistRow.kt::d77849793749b910",
+          "summary": "Boilerplate block repeated across 2 files (window 13 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ArtistRow.kt:65, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt:160",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailArtworkHeader.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailArtworkHeader.kt::e5f8b05653e4c93a",
+          "summary": "Boilerplate block repeated across 2 files (window 5 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailArtworkHeader.kt:19, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt:25",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt::00baf0d0a04e04b8",
+          "summary": "Boilerplate block repeated across 4 files (window 7 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt:17, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt:17, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt:16, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/TrackInfoContent.kt:22",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt::b91538c90c3f21b9",
+          "summary": "Boilerplate block repeated across 2 files (window 11 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt:28, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt:35",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt::ebfb0fd6667c5e86",
+          "summary": "Boilerplate block repeated across 4 files (window 16 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt:90, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt:77, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt:83, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/TrackRow.kt:147",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt::1b68d2c6c1e06731",
+          "summary": "Boilerplate block repeated across 2 files (window 7 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt:4, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/LibraryPlaybackActions.kt:3",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt::aecf66bd2fe07225",
+          "summary": "Boilerplate block repeated across 2 files (window 7 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt:33, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt:26",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt::f296e252036f8ba3",
+          "summary": "Boilerplate block repeated across 2 files (window 7 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt:1, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/SistrumIconButton.kt:1",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailSectionHeader.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailSectionHeader.kt::abb22eab802f64c1",
+          "summary": "Boilerplate block repeated across 2 files (window 5 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailSectionHeader.kt:12, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt:24",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt::bd73c63692e0ac67",
+          "summary": "Boilerplate block repeated across 2 files (window 9 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt:7, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/TrackSortHeaderButton.kt:5",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailArtworkHeader.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailArtworkHeader.kt::ktlint_violation::33",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailFeaturedAlbumCard.kt::ktlint_violation::40",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt::ktlint_violation::127",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt::ktlint_violation::150",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt::ktlint_violation::42",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt::ktlint_violation::46",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassControls.kt::ktlint_violation::82",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt::ktlint_violation::24",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt::ktlint_violation::25",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt::ktlint_violation::26",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailMotion.kt::ktlint_violation::27",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailSectionHeader.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailSectionHeader.kt::ktlint_violation::23",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt::ktlint_violation::121",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailShelfCards.kt::ktlint_violation::38",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailTrackRow.kt::ktlint_violation::39",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        }
+      ],
+      "no_longer_reported": [
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ArtistRow.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ArtistRow.kt::ebfb0fd6667c5e86",
+          "summary": "Boilerplate block repeated across 2 files (window 13 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/ArtistRow.kt:65, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/TrackRow.kt:147",
+          "tier": 3
+        }
+      ],
+      "persistent_count": 336,
+      "status": "OK"
+    }
+  },
+  "scope": "affected_directories",
+  "status": "OK"
+}

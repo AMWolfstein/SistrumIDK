@@ -11,6 +11,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import kotlin.math.pow
 
 class DetailTokensTest {
     @Test
@@ -224,6 +225,58 @@ class DetailTokensTest {
         assertEquals(MaterialSymbols.Close, DetailIcons.close)
         assertTrue(DetailIcons.back.isNotBlank())
     }
+
+    @Test
+    fun `play disc keeps contrast against page background in light and dark`() {
+        assertEquals(Color.Black, DetailColors.Light.playButtonFill)
+        assertEquals(Color.White, DetailColors.Dark.playButtonFill)
+        assertTrue(DetailColors.Light.glassControlStroke != DetailColors.Light.glassHairline)
+
+        val dominant = Color(0xFF3366CC)
+        val vibrant = Color(0xFFFF6600)
+        val edge = Color(0xFF102040)
+        for (tokens in listOf(DetailTokens.Light, DetailTokens.Dark)) {
+            val derived =
+                if (tokens.colors.isDark) {
+                    ArtworkPalette.fromSeed(dominant, vibrant, edge, dark = true)
+                } else {
+                    ArtworkPalette.fromSeed(dominant, vibrant, edge, dark = false)
+                }
+            val surfaces =
+                listOf(
+                    tokens.colors.background,
+                    tokens.artworkPalette.background,
+                    tokens.artworkPalette.wash,
+                    derived.background,
+                    derived.wash,
+                )
+            for (surface in surfaces) {
+                val ratio = contrastRatio(tokens.colors.playButtonFill, surface)
+                assertTrue(
+                    "Play disc contrast ${if (tokens.colors.isDark) "dark" else "light"} " +
+                        "against $surface was $ratio:1 (need >= 3:1)",
+                    ratio >= 3f,
+                )
+            }
+        }
+    }
+}
+
+private fun relativeLuminance(color: Color): Float {
+    fun linear(channel: Float): Float = if (channel <= 0.04045f) channel / 12.92f else ((channel + 0.055f) / 1.055f).pow(2.4f)
+
+    return 0.2126f * linear(color.red) + 0.7152f * linear(color.green) + 0.0722f * linear(color.blue)
+}
+
+private fun contrastRatio(
+    first: Color,
+    second: Color,
+): Float {
+    val a = relativeLuminance(first)
+    val b = relativeLuminance(second)
+    val lighter = maxOf(a, b)
+    val darker = minOf(a, b)
+    return (lighter + 0.05f) / (darker + 0.05f)
 }
 
 private data class TestHsl(

@@ -135,6 +135,12 @@ data class DetailColors(
     val glassTint: Color,
     val glassHairline: Color,
     val glassButtonFill: Color,
+    /** Fill for glass circular controls; visible on the default Light and Dark pages. */
+    val glassControlFill: Color,
+    /** Hairline for glass circular controls; stronger than the white veil on Light. */
+    val glassControlStroke: Color,
+    /** Opaque Play disc behind the punched-out triangle; black on Light, white on Dark. */
+    val playButtonFill: Color,
     val coverHairline: Color,
     val secondaryText: Color,
 ) {
@@ -157,6 +163,9 @@ data class DetailColors(
                 glassTint = Color(0xFFFAFAFA).copy(alpha = 0.4f),
                 glassHairline = Color.White.copy(alpha = 0.10f),
                 glassButtonFill = Color.White.copy(alpha = 0.07f),
+                glassControlFill = Color(0xFF6E6E73).copy(alpha = 0.12f),
+                glassControlStroke = Color(0xFF6E6E73).copy(alpha = 0.55f),
+                playButtonFill = Color.Black,
                 coverHairline = Color.White.copy(alpha = 0.215f),
                 secondaryText = Color.Black.copy(alpha = 0.55f),
             )
@@ -177,6 +186,9 @@ data class DetailColors(
                 glassTint = Color(0xFF121212).copy(alpha = 0.4f),
                 glassHairline = Color.White.copy(alpha = 0.10f),
                 glassButtonFill = Color.White.copy(alpha = 0.07f),
+                glassControlFill = Color.White.copy(alpha = 0.07f),
+                glassControlStroke = Color.White.copy(alpha = 0.10f),
+                playButtonFill = Color.White,
                 coverHairline = Color.White.copy(alpha = 0.215f),
                 secondaryText = Color.White.copy(alpha = 0.55f),
             )
