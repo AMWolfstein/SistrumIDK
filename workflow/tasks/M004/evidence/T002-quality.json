@@ -1,0 +1,182 @@
+{
+  "base": "HEAD",
+  "paths": [
+    "mobile/androidApp/build.gradle.kts",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/HazeApiProbe.kt"
+  ],
+  "policy": "Advisory candidates only; reviewer verifies with CGC/compiler/tests; confirmed debt via knowledge command. No score or autofix.",
+  "results": {
+    "cxx": {
+      "after_count": 76,
+      "before_count": 76,
+      "new": [],
+      "no_longer_reported": [],
+      "persistent_count": 76,
+      "status": "OK"
+    },
+    "kotlin": {
+      "after_count": 2551,
+      "before_count": 2550,
+      "new": [
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::174",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::175",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::180",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::181",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::184",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::185",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::193",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::194",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::251",
+          "summary": "Missing trailing comma before ')' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/HazeApiProbe.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/HazeApiProbe.kt::ktlint_violation::28",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        }
+      ],
+      "no_longer_reported": [
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::172",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::173",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::176",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::179",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::182",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::183",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::189",
+          "summary": "Needless blank line(s) (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::192",
+          "summary": "Expected newline before '.' (can be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/build.gradle.kts",
+          "id": "ktlint_violation::mobile/androidApp/build.gradle.kts::ktlint_violation::249",
+          "summary": "Missing trailing comma before ')' (can be auto-corrected)",
+          "tier": 2
+        }
+      ],
+      "persistent_count": 2541,
+      "status": "OK"
+    }
+  },
+  "scope": "affected_directories",
+  "status": "OK"
+}
