@@ -1,0 +1,23 @@
+{
+  "task": "T001",
+  "base": "b351c1629e1f6dd7e5d66e3542c6571ea14e6e38",
+  "snapshot": "0cf17641cdb080b5dd54c48a011bd1c29dfa3602390a3e2006e7e652ecc64003",
+  "checks": {
+    ":sharedLogic:testAndroidHostTest": 0,
+    ":androidApp:assembleDebug": 0,
+    "[\"bash\", \"-c\", \"set -e; bash mobile/tools/parity/build.sh; rm -f mobile/build/host-jni/*.so; cmake -S mobile/androidApp/src/main/cpp -B mobile/build/host-jni; cmake --build mobile/build/host-jni --parallel 4; l=$(ls mobile/build/host-jni/lib*_lyrics.so); ./mobile/gradlew -p mobile :androidApp:testDevDebugUnitTest -PlyricsHostLibrary=build/host-jni/$(basename $l) -PhostJniDir=build/host-jni\"]": 0
+  },
+  "graph": {
+    "status": "NOT_NEEDED"
+  },
+  "review": {
+    "debt_schema": 1,
+    "author": "Thoth",
+    "reviewer": "Anubis",
+    "result": "PASS",
+    "evidence": "workflow/tasks/M004/evidence/T001-review.md",
+    "report_hash": "c34b5cead90a5d7e3322f09ccbb8ddc81aa2ac31de6cd4dc2ab7d049408e2cd8",
+    "snapshot": "0cf17641cdb080b5dd54c48a011bd1c29dfa3602390a3e2006e7e652ecc64003"
+  },
+  "recovery": []
+}

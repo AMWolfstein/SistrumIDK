@@ -11,7 +11,7 @@ Mission objective: replace the Sistrum UI with a BitChord-based UI. Current scop
 
 ## Execution tasks
 
-- [ ] T001 — Source audit and planning
+- [x] T001 — Source audit and planning
   - Depends on: none.
   - Files: `workflow/tasks/M004/evidence/T001-source-audit.md` only.
   - Steps: audit BitChord's Artist screen and its direct and indirect visual dependencies; audit Mornye's mobile online Artist screen under the Mornye theme and extract real dimensions, proportions, spacing, responsive formulas and constraints from source; list reusable Sistrum components and ones to replace; map BitChord components to Sistrum architecture; record upstream licenses and attribution to preserve.
