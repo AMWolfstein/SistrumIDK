@@ -1,13 +1,21 @@
 {
   "state": {
+    "amendments": [
+      "Design files are frozen after plan-ready; move the audit and Haze notes to evidence/"
+    ],
     "awaiting_commit": "M004",
     "base": "b351c1629e1f6dd7e5d66e3542c6571ea14e6e38",
     "contract_hash": "09a9667adaaf31cca49b75a89dc3ce41b984f2db12544764af2498a084b5df71",
+    "delivery": {
+      "commit": "95cada63eb96467068f253316bf0befc586d4662",
+      "status": "PUSHED"
+    },
     "design_hash": "cf758cda6d53d87a712754b03d512bff1f4e5c262724e30b0801d32597d03a0c",
     "fixtures": [],
     "id": "M004",
+    "last_commit": "95cada63eb96467068f253316bf0befc586d4662",
     "mode": "feature",
-    "plan_hash": "e09198a95d5bbf1474752afaf7dab274c7c99e5d423a1385ce9d9065318ca966",
+    "plan_hash": "f506b426705ead9a2470d6bd7b541f45318e91c191d77dbea84024bef51e16bf",
     "title": "UI upgrade: BitChord-based Artist screen",
     "tor": false
   },

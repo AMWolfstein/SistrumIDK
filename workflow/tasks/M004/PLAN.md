@@ -13,13 +13,13 @@ Mission objective: replace the Sistrum UI with a BitChord-based UI. Current scop
 
 - [ ] T001 — Source audit and planning
   - Depends on: none.
-  - Files: `workflow/tasks/M004/design/02-source-audit.md` only.
+  - Files: `workflow/tasks/M004/evidence/T001-source-audit.md` only.
   - Steps: audit BitChord's Artist screen and its direct and indirect visual dependencies; audit Mornye's mobile online Artist screen under the Mornye theme and extract real dimensions, proportions, spacing, responsive formulas and constraints from source; list reusable Sistrum components and ones to replace; map BitChord components to Sistrum architecture; record upstream licenses and attribution to preserve.
   - Tests: none (document). Reference projects unmodified.
   - Acceptance: every dimension cites a source file and line; no screenshot estimates; component map and license list complete.
 - [ ] T002 — Haze compatibility
   - Depends on: T001.
-  - Files: `mobile/gradle/libs.versions.toml`, `mobile/androidApp/build.gradle.kts` (only if needed), `workflow/tasks/M004/design/03-haze.md`.
+  - Files: `mobile/gradle/libs.versions.toml`, `mobile/androidApp/build.gradle.kts` (only if needed), `workflow/tasks/M004/evidence/T002-haze.md`.
   - Steps: verify Haze 2.3.0 coordinates, glass and blur API and build requirements against the current toolchain; add only the required dependencies; verify compile. If an unrelated toolchain upgrade is required, stop and report the blocker.
   - Tests: build and both unit suites.
   - Acceptance: dependency set documented; app compiles with Haze glass and blur available.
@@ -62,4 +62,5 @@ Mission objective: replace the Sistrum UI with a BitChord-based UI. Current scop
 ## Decisions and evidence
 
 - Mission M004 is the single Mission for the whole UI upgrade; it stays open after the Artist milestone.
+- The source audit lives in `evidence/T001-source-audit.md` (design files are frozen after plan-ready); `design/02-implementation.md` calls it `02-source-audit.md`, same document.
 - Haze 2.3.0 is already declared in `libs.versions.toml` (core and blur); T002 verifies glass support.
