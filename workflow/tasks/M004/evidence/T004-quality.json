@@ -1,0 +1,201 @@
+{
+  "base": "HEAD",
+  "paths": [
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassRendering.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/HazeApiProbe.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfigTest.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassRenderingTest.kt"
+  ],
+  "policy": "Advisory candidates only; reviewer verifies with CGC/compiler/tests; confirmed debt via knowledge command. No score or autofix.",
+  "results": {
+    "kotlin": {
+      "after_count": 261,
+      "before_count": 241,
+      "new": [
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::224",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::225",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::226",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::227",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::228",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::64",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::65",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::67",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::68",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::69",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::70",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::71",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::72",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::73",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::74",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::75",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::76",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::78",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::79",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::80",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/DetailGlassConfig.kt::ktlint_violation::81",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        }
+      ],
+      "no_longer_reported": [
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/HazeApiProbe.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/HazeApiProbe.kt::ktlint_violation::28",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        }
+      ],
+      "persistent_count": 240,
+      "status": "OK"
+    }
+  },
+  "scope": "affected_directories",
+  "status": "OK"
+}

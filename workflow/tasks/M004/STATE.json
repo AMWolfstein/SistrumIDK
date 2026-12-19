@@ -3,7 +3,7 @@
     "amendments": [
       "Design files are frozen after plan-ready; move the audit and Haze notes to evidence/"
     ],
-    "awaiting_commit": "M004-T003",
+    "awaiting_commit": "M004-T004",
     "base": "b351c1629e1f6dd7e5d66e3542c6571ea14e6e38",
     "checks": {
       ":androidApp:assembleDebug": 0,
@@ -13,33 +13,34 @@
     "completed_tasks": [
       "T001",
       "T002",
-      "T003"
+      "T003",
+      "T004"
     ],
     "contract_hash": "09a9667adaaf31cca49b75a89dc3ce41b984f2db12544764af2498a084b5df71",
     "delivery": {
-      "commit": "0929b5db0f1b0699b1935233bf7932c5809f12a1",
+      "commit": "f736010baa684a58a12e072c497d6265ef8753d7",
       "status": "PUSHED"
     },
     "design_hash": "cf758cda6d53d87a712754b03d512bff1f4e5c262724e30b0801d32597d03a0c",
     "failures": 0,
     "fixtures": [],
     "graph": {
-      "error": "Traceback (most recent call last):\n  File \"/home/amwolfstein/Documents/GitHub/Sistrum/workflow/codegraph/code_tools.py\", line 264, in <module>\n    main()\n    ~~~~^^\n  File \"/home/amwolfstein/Documents/GitHub/Sistrum/workflow/codegraph/code_tools.py\", line 240, in main\n    path, data = update(root, args.paths, args.workflow)\n                 ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amwolfstein/Documents/GitHub/Sistrum/workflow/codegraph/code_tools.py\", line 163, in update\n    native_bindings=native_bindings.inventory(texts, jvm_symbols(result['nodes'], texts)),\n                                                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amwolfstein/Documents/GitHub/Sistrum/workflow/codegraph/code_tools.py\", line 96, in jvm_symbols\n    code = native_bindings.masked(texts[file])\n                                  ~~~~~^^^^^^\nKeyError: 'mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/AppNavigationTest.kt'\n",
-      "output": "",
-      "status": "FAILED"
+      "error": "",
+      "output": "{\"map\": \"/home/amwolfstein/Documents/GitHub/Sistrum/workflow/runtime/codegraph/map.json\", \"symbols\": 8750, \"relationships\": 34487, \"stats\": {\"extracted_sources\": 688, \"partial_sources\": 0, \"unindexed_sources\": 4, \"rejected_cross_language_calls\": 95, \"index_seconds\": 52.3, \"reused_graph\": false}, \"graph\": {\"stale\": false, \"stale_reason\": null}}\n",
+      "status": "OK"
     },
     "id": "M004",
-    "last_commit": "0929b5db0f1b0699b1935233bf7932c5809f12a1",
+    "last_commit": "f736010baa684a58a12e072c497d6265ef8753d7",
     "mode": "feature",
-    "plan_hash": "967bb8cd9792ea49509c71b72e7b6216af23aa71c3cc20dae260fd64860b795b",
+    "plan_hash": "00564d6e606bcafb5ef3df48630386f1e5c3e6667903733b3ef8d64ecd2462c0",
     "review_evidence": {
       "author": "Ptah",
       "debt_schema": 1,
-      "evidence": "workflow/tasks/M004/evidence/T003-review.md",
-      "report_hash": "8fd7fd94d58fc40d2e400ab23fe3bf4fcceff4b8837e58431518f0066a4b4922",
+      "evidence": "workflow/tasks/M004/evidence/T004-review.md",
+      "report_hash": "801e352f46d5baa0c3607283cbbcfd337bacdb163d64f774d5055409492edb7d",
       "result": "PASS",
       "reviewer": "Anubis",
-      "snapshot": "586f8d0619ba0af047fce627a1a68093135dd49d221249b8572ee2e29c1ae5e4"
+      "snapshot": "49edb1a65ece69ff8f0e2106b72f4bd3facacb268077c261f7acfcd0a5a162c8"
     },
     "task_evidence": {
       "T001": {
@@ -92,6 +93,23 @@
           "snapshot": "586f8d0619ba0af047fce627a1a68093135dd49d221249b8572ee2e29c1ae5e4"
         },
         "snapshot": "586f8d0619ba0af047fce627a1a68093135dd49d221249b8572ee2e29c1ae5e4"
+      },
+      "T004": {
+        "checks": {
+          ":androidApp:assembleDebug": 0,
+          ":sharedLogic:testAndroidHostTest": 0,
+          "[\"bash\", \"-c\", \"set -e; bash mobile/tools/parity/build.sh; rm -f mobile/build/host-jni/*.so; cmake -S mobile/androidApp/src/main/cpp -B mobile/build/host-jni; cmake --build mobile/build/host-jni --parallel 4; l=$(ls mobile/build/host-jni/lib*_lyrics.so); ./mobile/gradlew -p mobile :androidApp:testDevDebugUnitTest -PlyricsHostLibrary=build/host-jni/$(basename $l) -PhostJniDir=build/host-jni\"]": 0
+        },
+        "review": {
+          "author": "Ptah",
+          "debt_schema": 1,
+          "evidence": "workflow/tasks/M004/evidence/T004-review.md",
+          "report_hash": "801e352f46d5baa0c3607283cbbcfd337bacdb163d64f774d5055409492edb7d",
+          "result": "PASS",
+          "reviewer": "Anubis",
+          "snapshot": "49edb1a65ece69ff8f0e2106b72f4bd3facacb268077c261f7acfcd0a5a162c8"
+        },
+        "snapshot": "49edb1a65ece69ff8f0e2106b72f4bd3facacb268077c261f7acfcd0a5a162c8"
       }
     },
     "title": "UI upgrade: BitChord-based Artist screen",

@@ -29,7 +29,7 @@ Mission objective: replace the Sistrum UI with a BitChord-based UI. Current scop
   - Steps: transfer only the BitChord theme elements the Artist screen needs; centralize Mornye Artist dimensions with relative, responsive calculation in dp/sp; support Light and Dark with the existing system-theme behavior.
   - Tests: unit tests for token and dimension calculations; both suites.
   - Acceptance: one theme, no per-screen copies, other screens unchanged.
-- [ ] T004 — Centralized rendering
+- [x] T004 — Centralized rendering
   - Depends on: T002, T003.
   - Files: one shared Haze rendering module under `ui/`.
   - Steps: implement shared Haze Glass and Blur; implement the three temporary modes (Full Liquid Glass, Lightweight Liquid Glass, Blur Only) with supported Haze APIs and identical layout; temporary selector for testing.
