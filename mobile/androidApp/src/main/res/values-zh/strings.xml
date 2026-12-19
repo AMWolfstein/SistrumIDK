@@ -286,6 +286,11 @@
     <plurals name="album_details_track_count">
         <item quantity="other">%d 首曲目</item>
     </plurals>
+    <string name="artist_recent_album">最新专辑</string>
+    <string name="artist_top_songs">热门歌曲</string>
+    <string name="artist_show_all">显示全部</string>
+    <string name="artist_featured_on">参与作品</string>
+    <string name="artist_similar">相似艺人</string>
     <string name="artist_details_title">艺术家</string>
     <string name="artist_details_empty_title">艺术家不可用</string>
     <string name="artist_details_empty_description">该艺术家已不在已同步的媒体库中。</string>

@@ -1,0 +1,920 @@
+{
+  "base": "HEAD",
+  "paths": [
+    "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+    "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContentTest.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/App.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/navigation/AppDestinationContent.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsViewModel.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistShelves.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistArtworkMenuTest.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistShelvesTest.kt"
+  ],
+  "policy": "Advisory candidates only; reviewer verifies with CGC/compiler/tests; confirmed debt via knowledge command. No score or autofix.",
+  "results": {
+    "kotlin": {
+      "after_count": 1665,
+      "before_count": 1664,
+      "new": [
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContentTest.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContentTest.kt::06ccd2d5aa2f7a07",
+          "summary": "Boilerplate block repeated across 2 files (window 7 lines): mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContentTest.kt:1, mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContentTest.kt:1",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/FindLyricsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/FindLyricsContent.kt::ea43ec90450f0ae1",
+          "summary": "Boilerplate block repeated across 2 files (window 7 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/FindLyricsContent.kt:20, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/AlbumDetailsContent.kt:11",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/AlbumDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/AlbumDetailsContent.kt::0878ee234a59db12",
+          "summary": "Boilerplate block repeated across 2 files (window 7 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/AlbumDetailsContent.kt:1, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:1",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::93bf27666207dc0e",
+          "summary": "Boilerplate block repeated across 2 files (window 9 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:67, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:45",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt::226bed986542c126",
+          "summary": "Boilerplate block repeated across 2 files (window 8 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:114, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:114",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt::348ec3aeeb88b996",
+          "summary": "Boilerplate block repeated across 2 files (window 17 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:121, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:121",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt::5eafb7d0e31f0cb9",
+          "summary": "Boilerplate block repeated across 2 files (window 6 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:92, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:92",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt::5efdd7596d47a3ca",
+          "summary": "Boilerplate block repeated across 2 files (window 9 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:28, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:28",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt::823b4464d14f3bd0",
+          "summary": "Boilerplate block repeated across 2 files (window 26 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:1, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:1",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt::aed7d5a10965fe15",
+          "summary": "Boilerplate block repeated across 2 files (window 13 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:40, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:40",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::106",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::114",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::127",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::157",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::170",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::185",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::198",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::218",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::231",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::249",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::261",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::284",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::70",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::78",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::86",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::94",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/App.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/App.kt::ktlint_violation::963",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::ktlint_violation::299",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::ktlint_violation::60",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::147",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::170",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::245",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::318",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::372",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::394",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::469",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::494",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::509",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::590",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::617",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::101",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::130",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::163",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::199",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::286",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::307",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::331",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::341",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::357",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::367",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::442",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::458",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::81",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt::ktlint_violation::218",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt::ktlint_violation::268",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt::ktlint_violation::312",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        }
+      ],
+      "no_longer_reported": [
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContentTest.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContentTest.kt::06ccd2d5aa2f7a07",
+          "summary": "Boilerplate block repeated across 3 files (window 7 lines): mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContentTest.kt:1, mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContentTest.kt:1, mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContentTest.kt:1",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/FindLyricsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/FindLyricsContent.kt::52bfddf2da172462",
+          "summary": "Boilerplate block repeated across 2 files (window 9 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/components/FindLyricsContent.kt:18, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:7",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/AlbumDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/AlbumDetailsContent.kt::ea43ec90450f0ae1",
+          "summary": "Boilerplate block repeated across 2 files (window 11 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/AlbumDetailsContent.kt:11, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:9",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::226bed986542c126",
+          "summary": "Boilerplate block repeated across 3 files (window 8 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:137, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:114, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:114",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::348ec3aeeb88b996",
+          "summary": "Boilerplate block repeated across 3 files (window 17 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:144, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:121, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:121",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::5eafb7d0e31f0cb9",
+          "summary": "Boilerplate block repeated across 3 files (window 6 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:99, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:92, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:92",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::5efdd7596d47a3ca",
+          "summary": "Boilerplate block repeated across 3 files (window 9 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:31, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:28, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:28",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::823b4464d14f3bd0",
+          "summary": "Boilerplate block repeated across 3 files (window 26 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:1, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:1, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:1",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "boilerplate_duplication",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "boilerplate_duplication::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::aed7d5a10965fe15",
+          "summary": "Boilerplate block repeated across 3 files (window 13 lines): mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt:44, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ComposerDetailsContent.kt:40, mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/GenreDetailsContent.kt:40",
+          "tier": 3
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::104",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::112",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::125",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::155",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::168",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::183",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::196",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::215",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::228",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::246",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::258",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::281",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::68",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::76",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::84",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/androidTest/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensDeviceTest.kt::ktlint_violation::92",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/App.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/App.kt::ktlint_violation::962",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::ktlint_violation::40",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/screens/ArtistDetailsContent.kt::ktlint_violation::43",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::146",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::169",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::244",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::316",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::370",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::392",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::467",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::492",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::507",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::588",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryBrowserActionsParityTest.kt::ktlint_violation::615",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::100",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::129",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::162",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::198",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::280",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::301",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::325",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::335",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::351",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::361",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::430",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::446",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/browse/LibraryScreensHostTest.kt::ktlint_violation::80",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt::ktlint_violation::220",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt::ktlint_violation::270",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/parity/shell/ShellSelectionParityTest.kt::ktlint_violation::314",
+          "summary": "Function name should start with a lowercase letter (except factory methods) and use camel case (cannot be auto-corrected)",
+          "tier": 2
+        }
+      ],
+      "persistent_count": 1609,
+      "status": "OK"
+    }
+  },
+  "scope": "affected_directories",
+  "status": "OK"
+}

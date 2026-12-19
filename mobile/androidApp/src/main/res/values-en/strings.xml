@@ -288,6 +288,11 @@
         <item quantity="one">%d track</item>
         <item quantity="other">%d tracks</item>
     </plurals>
+    <string name="artist_recent_album">Recent album</string>
+    <string name="artist_top_songs">Top songs</string>
+    <string name="artist_show_all">Show all</string>
+    <string name="artist_featured_on">Featured on</string>
+    <string name="artist_similar">Fans might also like</string>
     <string name="artist_details_title">Artist</string>
     <string name="artist_details_empty_title">Artist unavailable</string>
     <string name="artist_details_empty_description">This artist is no longer in the library.</string>

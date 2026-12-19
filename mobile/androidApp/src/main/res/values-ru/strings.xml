@@ -292,6 +292,11 @@
         <item quantity="many">%d треков</item>
         <item quantity="other">%d треков</item>
     </plurals>
+    <string name="artist_recent_album">Последний альбом</string>
+    <string name="artist_top_songs">Лучшие песни</string>
+    <string name="artist_show_all">Показать все</string>
+    <string name="artist_featured_on">При участии</string>
+    <string name="artist_similar">Похожие исполнители</string>
     <string name="artist_details_title">Исполнитель</string>
     <string name="artist_details_empty_title">Исполнитель недоступен</string>
     <string name="artist_details_empty_description">Этого исполнителя больше нет в синхронизированной медиатеке.</string>

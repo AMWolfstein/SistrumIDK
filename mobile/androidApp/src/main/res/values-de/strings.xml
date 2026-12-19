@@ -288,6 +288,11 @@
         <item quantity="one">%d Titel</item>
         <item quantity="other">%d Titel</item>
     </plurals>
+    <string name="artist_recent_album">Neuestes Album</string>
+    <string name="artist_top_songs">Top-Songs</string>
+    <string name="artist_show_all">Alle anzeigen</string>
+    <string name="artist_featured_on">Mitgewirkt auf</string>
+    <string name="artist_similar">Ähnliche Künstler</string>
     <string name="artist_details_title">Künstler</string>
     <string name="artist_details_empty_title">Künstler nicht verfügbar</string>
     <string name="artist_details_empty_description">Dieser Künstler befindet sich nicht mehr in der synchronisierten Mediathek.</string>

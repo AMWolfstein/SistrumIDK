@@ -286,6 +286,11 @@
     <plurals name="album_details_track_count">
         <item quantity="other">%d เพลง</item>
     </plurals>
+    <string name="artist_recent_album">อัลบั้มล่าสุด</string>
+    <string name="artist_top_songs">เพลงยอดนิยม</string>
+    <string name="artist_show_all">แสดงทั้งหมด</string>
+    <string name="artist_featured_on">ผลงานที่ร่วมร้อง</string>
+    <string name="artist_similar">ศิลปินที่คล้ายกัน</string>
     <string name="artist_details_title">ศิลปิน</string>
     <string name="artist_details_empty_title">ศิลปินไม่พร้อมใช้งาน</string>
     <string name="artist_details_empty_description">ศิลปินนี้ไม่ได้อยู่ในคลังเพลงที่ซิงค์แล้ว</string>

@@ -288,6 +288,11 @@
         <item quantity="one">%d morceau</item>
         <item quantity="other">%d morceaux</item>
     </plurals>
+    <string name="artist_recent_album">Album récent</string>
+    <string name="artist_top_songs">Titres phares</string>
+    <string name="artist_show_all">Tout afficher</string>
+    <string name="artist_featured_on">Participations</string>
+    <string name="artist_similar">Artistes similaires</string>
     <string name="artist_details_title">Artiste</string>
     <string name="artist_details_empty_title">Artiste indisponible</string>
     <string name="artist_details_empty_description">Cet artiste n\'est plus dans la bibliothèque synchronisée.</string>

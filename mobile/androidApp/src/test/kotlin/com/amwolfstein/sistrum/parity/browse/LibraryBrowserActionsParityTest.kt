@@ -14,6 +14,7 @@ import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.longClick
@@ -302,14 +303,15 @@ class LibraryBrowserActionsParityTest {
             }
 
             show { ArtistDetailsContent(uiState = artist, listState = rememberLazyListState()) }
-            val tops =
+            val positions =
                 albumOrder.map {
                     compose
-                        .onNodeWithText(it)
+                        .onNode(hasText(it) and hasAnyAncestor(hasTestTag("artist.albums")))
                         .getUnclippedBoundsInRoot()
-                        .top.value
+                        .left.value
                 }
-            assertEquals(tops.sorted(), tops)
+            assertEquals(positions.sorted(), positions)
+            assertEquals(albumOrder.size, positions.distinct().size)
         }
 
     @Test

@@ -288,6 +288,11 @@
         <item quantity="one">%d faixa</item>
         <item quantity="other">%d faixas</item>
     </plurals>
+    <string name="artist_recent_album">Álbum recente</string>
+    <string name="artist_top_songs">Principais músicas</string>
+    <string name="artist_show_all">Mostrar tudo</string>
+    <string name="artist_featured_on">Participações</string>
+    <string name="artist_similar">Artistas semelhantes</string>
     <string name="artist_details_title">Artista</string>
     <string name="artist_details_empty_title">Artista indisponível</string>
     <string name="artist_details_empty_description">Este artista já não existe na biblioteca sincronizada.</string>

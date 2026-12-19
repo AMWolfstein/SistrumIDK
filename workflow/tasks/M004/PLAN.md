@@ -41,7 +41,7 @@ Mission objective: replace the Sistrum UI with a BitChord-based UI. Current scop
   - Steps: only components the Artist screen needs (glass buttons and controls, background and artwork effects, track rows, album cards, section headers, animations).
   - Tests: component tests where practical; both suites.
   - Acceptance: reusable and centralized; no component added that Artist does not use.
-- [ ] T006 — Artist screen
+- [x] T006 — Artist screen
   - Depends on: T005.
   - Files: `ui/screens/Artist*.kt`, the minimum navigation glue.
   - Steps: implement the new layout on the existing ArtistDetailsViewModel and repositories; keep playback, shuffle, favorites, ratings, selection, context actions, navigation, metadata and empty/loading/error states; replace the old Artist UI; remove superseded Artist-only components only after verifying zero remaining consumers.

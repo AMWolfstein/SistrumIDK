@@ -487,143 +487,144 @@ internal fun App(
                         color = albumHeroColor,
                         visible =
                             currentPage == AppStackPage.AlbumDetails || currentPage == AppStackPage.PlaylistDetails ||
-                                currentPage == AppStackPage.ArtistDetails || currentPage == AppStackPage.GenreDetails ||
+                                currentPage == AppStackPage.GenreDetails ||
                                 currentPage == AppStackPage.ComposerDetails,
                     )
-                    StackPageHeader(
-                        title = pageTitle,
-                        hazeState = hazeState,
-                        isContentScrolled = showHeaderBlur,
-                        onBackClick =
-                            if (showBack) {
-                                { onIntent(AppIntent.NavigateBack) }
-                            } else {
-                                null
-                            },
-                        hasActions =
-                            showLibrarySortAction || showPlaylistAddAction || currentPage == AppStackPage.SettingsEqualizer ||
-                                currentPage == AppStackPage.SettingsLyrics,
-                        animateChanges = animateHeaderChanges,
-                        titleStackKey = "${uiState.selectedDestination.name}:${currentPage.name}",
-                        isForward = isForwardHeaderTransition,
-                        backGlassTintAlpha =
-                            if (currentPage == AppStackPage.AlbumDetails || currentPage == AppStackPage.PlaylistDetails ||
-                                currentPage == AppStackPage.ArtistDetails ||
-                                currentPage == AppStackPage.GenreDetails ||
-                                currentPage == AppStackPage.ComposerDetails
-                            ) {
-                                0.08f
-                            } else {
-                                null
-                            },
-                    ) {
-                        if (showPlaylistAddAction) {
-                            Row {
+                    if (currentPage != AppStackPage.ArtistDetails) {
+                        StackPageHeader(
+                            title = pageTitle,
+                            hazeState = hazeState,
+                            isContentScrolled = showHeaderBlur,
+                            onBackClick =
+                                if (showBack) {
+                                    { onIntent(AppIntent.NavigateBack) }
+                                } else {
+                                    null
+                                },
+                            hasActions =
+                                showLibrarySortAction || showPlaylistAddAction || currentPage == AppStackPage.SettingsEqualizer ||
+                                    currentPage == AppStackPage.SettingsLyrics,
+                            animateChanges = animateHeaderChanges,
+                            titleStackKey = "${uiState.selectedDestination.name}:${currentPage.name}",
+                            isForward = isForwardHeaderTransition,
+                            backGlassTintAlpha =
+                                if (currentPage == AppStackPage.AlbumDetails || currentPage == AppStackPage.PlaylistDetails ||
+                                    currentPage == AppStackPage.GenreDetails ||
+                                    currentPage == AppStackPage.ComposerDetails
+                                ) {
+                                    0.08f
+                                } else {
+                                    null
+                                },
+                        ) {
+                            if (showPlaylistAddAction) {
+                                Row {
+                                    SistrumGlassIconButton(
+                                        hazeState = hazeState,
+                                        symbol = MaterialSymbols.Upload,
+                                        label = stringResource(R.string.playlist_import),
+                                        onClick = {
+                                            importPlaylistLauncher.launch(
+                                                arrayOf(
+                                                    "audio/x-mpegurl",
+                                                    "application/vnd.apple.mpegurl",
+                                                    "audio/mpegurl",
+                                                    "text/plain",
+                                                    "application/octet-stream",
+                                                ),
+                                            )
+                                        },
+                                    )
+                                    SistrumGlassIconButton(
+                                        hazeState = hazeState,
+                                        symbol = MaterialSymbols.Add,
+                                        label = stringResource(R.string.playlist_create),
+                                        onClick = { createPlaylistSheet = CreatePlaylistSheetRequest() },
+                                    )
+                                    SistrumGlassIconButton(
+                                        hazeState = hazeState,
+                                        symbol = MaterialSymbols.Tune,
+                                        label = stringResource(R.string.playlist_new_smart),
+                                        onClick = {
+                                            smartEditorPlaylistId = null
+                                            showSmartPlaylistSheet = true
+                                        },
+                                    )
+                                }
+                            } else if (currentPage == AppStackPage.SettingsEqualizer) {
                                 SistrumGlassIconButton(
                                     hazeState = hazeState,
-                                    symbol = MaterialSymbols.Upload,
-                                    label = stringResource(R.string.playlist_import),
-                                    onClick = {
-                                        importPlaylistLauncher.launch(
-                                            arrayOf(
-                                                "audio/x-mpegurl",
-                                                "application/vnd.apple.mpegurl",
-                                                "audio/mpegurl",
-                                                "text/plain",
-                                                "application/octet-stream",
-                                            ),
-                                        )
-                                    },
+                                    symbol = MaterialSymbols.MoreVert,
+                                    label = stringResource(R.string.equalizer_profile_menu),
+                                    onClick = { equalizerProfileSheet = EqualizerProfileSheet.Menu },
                                 )
+                            } else if (currentPage == AppStackPage.SettingsLyrics) {
                                 SistrumGlassIconButton(
                                     hazeState = hazeState,
-                                    symbol = MaterialSymbols.Add,
-                                    label = stringResource(R.string.playlist_create),
-                                    onClick = { createPlaylistSheet = CreatePlaylistSheetRequest() },
+                                    symbol = MaterialSymbols.Info,
+                                    label = stringResource(R.string.lyrics_info_action),
+                                    onClick = { showLyricsInfoSheet = true },
                                 )
-                                SistrumGlassIconButton(
+                            } else if (currentPage == AppStackPage.LibraryTracks) {
+                                LibrarySortHeaderButton(
                                     hazeState = hazeState,
-                                    symbol = MaterialSymbols.Tune,
-                                    label = stringResource(R.string.playlist_new_smart),
-                                    onClick = {
-                                        smartEditorPlaylistId = null
-                                        showSmartPlaylistSheet = true
-                                    },
+                                    options = TrackSortOption.entries.map { LibrarySortOption(it, it.labelRes) },
+                                    selectedOption = tracksUiState.sortOption,
+                                    sortOrder = tracksUiState.sortOrder,
+                                    onSortOptionSelected = library.tracks.onSortOptionSelected,
+                                    onToggleSortOrder = library.tracks.onToggleSortOrder,
+                                )
+                            } else if (currentPage == AppStackPage.LibraryArtists) {
+                                LibrarySortHeaderButton(
+                                    hazeState = hazeState,
+                                    options =
+                                        listOf(
+                                            LibrarySortOption(ArtistSortOption.Name, R.string.sort_name),
+                                            LibrarySortOption(ArtistSortOption.DateAdded, R.string.sort_date_added),
+                                        ),
+                                    selectedOption = artistsUiState.sortOption,
+                                    sortOrder = artistsUiState.sortOrder,
+                                    onSortOptionSelected = library.artists.onSortOptionSelected,
+                                    onToggleSortOrder = library.artists.onToggleSortOrder,
+                                )
+                            } else if (currentPage == AppStackPage.LibraryAlbums) {
+                                LibrarySortHeaderButton(
+                                    hazeState = hazeState,
+                                    options = AlbumSortOption.entries.map { LibrarySortOption(it, it.labelRes) },
+                                    selectedOption = albumsUiState.sortOption,
+                                    sortOrder = albumsUiState.sortOrder,
+                                    onSortOptionSelected = library.albums.onSortOptionSelected,
+                                    onToggleSortOrder = library.albums.onToggleSortOrder,
+                                    layoutMode = albumsUiState.layoutMode,
+                                    onLayoutModeSelected = library.albums.onLayoutModeSelected,
+                                )
+                            } else if (currentPage == AppStackPage.LibraryGenres) {
+                                LibrarySortHeaderButton(
+                                    hazeState = hazeState,
+                                    options =
+                                        listOf(
+                                            LibrarySortOption(GenreSortOption.Name, R.string.sort_name),
+                                            LibrarySortOption(GenreSortOption.DateAdded, R.string.sort_date_added),
+                                        ),
+                                    selectedOption = genresUiState.sortOption,
+                                    sortOrder = genresUiState.sortOrder,
+                                    onSortOptionSelected = library.genres.onSortOptionSelected,
+                                    onToggleSortOrder = library.genres.onToggleSortOrder,
+                                )
+                            } else if (currentPage == AppStackPage.LibraryComposers) {
+                                LibrarySortHeaderButton(
+                                    hazeState = hazeState,
+                                    options =
+                                        listOf(
+                                            LibrarySortOption(ComposerSortOption.Name, R.string.sort_name),
+                                            LibrarySortOption(ComposerSortOption.DateAdded, R.string.sort_date_added),
+                                        ),
+                                    selectedOption = composersUiState.sortOption,
+                                    sortOrder = composersUiState.sortOrder,
+                                    onSortOptionSelected = library.composers.onSortOptionSelected,
+                                    onToggleSortOrder = library.composers.onToggleSortOrder,
                                 )
                             }
-                        } else if (currentPage == AppStackPage.SettingsEqualizer) {
-                            SistrumGlassIconButton(
-                                hazeState = hazeState,
-                                symbol = MaterialSymbols.MoreVert,
-                                label = stringResource(R.string.equalizer_profile_menu),
-                                onClick = { equalizerProfileSheet = EqualizerProfileSheet.Menu },
-                            )
-                        } else if (currentPage == AppStackPage.SettingsLyrics) {
-                            SistrumGlassIconButton(
-                                hazeState = hazeState,
-                                symbol = MaterialSymbols.Info,
-                                label = stringResource(R.string.lyrics_info_action),
-                                onClick = { showLyricsInfoSheet = true },
-                            )
-                        } else if (currentPage == AppStackPage.LibraryTracks) {
-                            LibrarySortHeaderButton(
-                                hazeState = hazeState,
-                                options = TrackSortOption.entries.map { LibrarySortOption(it, it.labelRes) },
-                                selectedOption = tracksUiState.sortOption,
-                                sortOrder = tracksUiState.sortOrder,
-                                onSortOptionSelected = library.tracks.onSortOptionSelected,
-                                onToggleSortOrder = library.tracks.onToggleSortOrder,
-                            )
-                        } else if (currentPage == AppStackPage.LibraryArtists) {
-                            LibrarySortHeaderButton(
-                                hazeState = hazeState,
-                                options =
-                                    listOf(
-                                        LibrarySortOption(ArtistSortOption.Name, R.string.sort_name),
-                                        LibrarySortOption(ArtistSortOption.DateAdded, R.string.sort_date_added),
-                                    ),
-                                selectedOption = artistsUiState.sortOption,
-                                sortOrder = artistsUiState.sortOrder,
-                                onSortOptionSelected = library.artists.onSortOptionSelected,
-                                onToggleSortOrder = library.artists.onToggleSortOrder,
-                            )
-                        } else if (currentPage == AppStackPage.LibraryAlbums) {
-                            LibrarySortHeaderButton(
-                                hazeState = hazeState,
-                                options = AlbumSortOption.entries.map { LibrarySortOption(it, it.labelRes) },
-                                selectedOption = albumsUiState.sortOption,
-                                sortOrder = albumsUiState.sortOrder,
-                                onSortOptionSelected = library.albums.onSortOptionSelected,
-                                onToggleSortOrder = library.albums.onToggleSortOrder,
-                                layoutMode = albumsUiState.layoutMode,
-                                onLayoutModeSelected = library.albums.onLayoutModeSelected,
-                            )
-                        } else if (currentPage == AppStackPage.LibraryGenres) {
-                            LibrarySortHeaderButton(
-                                hazeState = hazeState,
-                                options =
-                                    listOf(
-                                        LibrarySortOption(GenreSortOption.Name, R.string.sort_name),
-                                        LibrarySortOption(GenreSortOption.DateAdded, R.string.sort_date_added),
-                                    ),
-                                selectedOption = genresUiState.sortOption,
-                                sortOrder = genresUiState.sortOrder,
-                                onSortOptionSelected = library.genres.onSortOptionSelected,
-                                onToggleSortOrder = library.genres.onToggleSortOrder,
-                            )
-                        } else if (currentPage == AppStackPage.LibraryComposers) {
-                            LibrarySortHeaderButton(
-                                hazeState = hazeState,
-                                options =
-                                    listOf(
-                                        LibrarySortOption(ComposerSortOption.Name, R.string.sort_name),
-                                        LibrarySortOption(ComposerSortOption.DateAdded, R.string.sort_date_added),
-                                    ),
-                                selectedOption = composersUiState.sortOption,
-                                sortOrder = composersUiState.sortOrder,
-                                onSortOptionSelected = library.composers.onSortOptionSelected,
-                                onToggleSortOrder = library.composers.onToggleSortOrder,
-                            )
                         }
                     }
                     createPlaylistSheet?.let { request ->

@@ -288,6 +288,11 @@
         <item quantity="one">%d brano</item>
         <item quantity="other">%d brani</item>
     </plurals>
+    <string name="artist_recent_album">Album recente</string>
+    <string name="artist_top_songs">Brani più popolari</string>
+    <string name="artist_show_all">Mostra tutto</string>
+    <string name="artist_featured_on">Collaborazioni</string>
+    <string name="artist_similar">Artisti simili</string>
     <string name="artist_details_title">Artista</string>
     <string name="artist_details_empty_title">Artista non disponibile</string>
     <string name="artist_details_empty_description">Questo artista non è più presente nella libreria sincronizzata.</string>

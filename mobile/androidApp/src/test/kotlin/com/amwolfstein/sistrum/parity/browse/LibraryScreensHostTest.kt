@@ -18,6 +18,7 @@ import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -196,7 +197,7 @@ class LibraryScreensHostTest {
 
     @Test
     fun U_LIB_06_U_LIB_08_U_LIB_09_each_album_group_header_has_its_own_play_and_menu_actions() {
-        // The original Android artist, genre and composer pages list albums only; tracks live on the album page.
+        // Artist now includes album tracks. Genre and composer list albums only, and tracks live on the album page.
         var page by mutableStateOf("artist")
         val albums = listOf(LibraryAlbum("first", "First"), LibraryAlbum("second", "Second"))
         val tracks =
@@ -264,7 +265,12 @@ class LibraryScreensHostTest {
                 opened = null
             }
             compose.onNodeWithTag("album-group-more-second").assertDoesNotExist()
-            compose.onNodeWithText("Alpha").assertDoesNotExist()
+            if (nextPage == "artist") {
+                compose.onNodeWithText("Alpha").assertIsDisplayed()
+                compose.onNodeWithText("Bravo").assertIsDisplayed()
+            } else {
+                compose.onNodeWithText("Alpha").assertDoesNotExist()
+            }
             compose.onNodeWithText("Loose").assertIsDisplayed()
             compose.onNodeWithText("Second").performClick()
             compose.runOnIdle { assertEquals("second", opened) }
@@ -359,7 +365,7 @@ class LibraryScreensHostTest {
 
     @Test
     fun U_LIB_06_U_LIB_08_U_LIB_09_detail_pages_list_tracks_under_their_albums() {
-        // The original Android artist, genre and composer pages list albums only; loose tracks remain playable.
+        // Artist now includes album tracks. Genre and composer list albums only, and loose tracks remain playable.
         var page by mutableStateOf("artist")
         var clicked: String? = null
         val album = LibraryAlbum("album", "Record")
@@ -419,8 +425,14 @@ class LibraryScreensHostTest {
                 page = next
                 clicked = null
             }
-            compose.onNodeWithText("Record").assertIsDisplayed()
-            compose.onNodeWithText("Inside").assertDoesNotExist()
+            if (next == "artist") {
+                compose.onAllNodesWithText("Record").onFirst().assertIsDisplayed()
+                compose.onNodeWithText("Inside").performClick()
+                compose.runOnIdle { assertEquals("1", clicked) }
+            } else {
+                compose.onNodeWithText("Record").assertIsDisplayed()
+                compose.onNodeWithText("Inside").assertDoesNotExist()
+            }
             compose.onNodeWithText("Loose").performClick()
             compose.runOnIdle { assertEquals("2", clicked) }
         }

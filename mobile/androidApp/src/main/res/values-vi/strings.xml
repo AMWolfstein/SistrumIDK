@@ -286,6 +286,11 @@
     <plurals name="album_details_track_count">
         <item quantity="other">%d bài hát</item>
     </plurals>
+    <string name="artist_recent_album">Album gần đây</string>
+    <string name="artist_top_songs">Bài hát hàng đầu</string>
+    <string name="artist_show_all">Xem tất cả</string>
+    <string name="artist_featured_on">Góp mặt trong</string>
+    <string name="artist_similar">Nghệ sĩ tương tự</string>
     <string name="artist_details_title">Nghệ sĩ</string>
     <string name="artist_details_empty_title">Nghệ sĩ không khả dụng</string>
     <string name="artist_details_empty_description">Nghệ sĩ này không còn trong thư viện đã đồng bộ.</string>

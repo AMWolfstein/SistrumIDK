@@ -5,12 +5,14 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.amwolfstein.sistrum.R
 import com.amwolfstein.sistrum.library.model.LibraryAlbum
@@ -207,6 +209,7 @@ class LibraryScreensDeviceTest {
                 onTrackClick = { clicked = it },
             )
         }
+        compose.onNodeWithTag("artist.detail").performScrollToNode(hasText("Song"))
         compose.onNodeWithText("Song").performClick()
         compose.runOnIdle { assertEquals("1", clicked) }
     }

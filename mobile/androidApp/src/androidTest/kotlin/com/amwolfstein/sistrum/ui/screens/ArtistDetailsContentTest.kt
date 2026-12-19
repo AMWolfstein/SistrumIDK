@@ -2,13 +2,17 @@ package com.amwolfstein.sistrum.ui.screens
 
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.ui.test.assertCountEquals
+import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createComposeRule
-import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import com.amwolfstein.sistrum.library.model.LibraryAlbum
 import com.amwolfstein.sistrum.library.model.LibraryArtist
 import com.amwolfstein.sistrum.settings.ThemeMode
@@ -52,8 +56,12 @@ class ArtistDetailsContentTest {
 
         composeTestRule.onAllNodesWithText("Muse").onFirst().assertExists()
         composeTestRule.onNodeWithText("2 albums · 3 tracks").assertExists()
-        composeTestRule.onNodeWithText("Absolution").performClick()
-        composeTestRule.onAllNodesWithTag("artist-detail-album-divider").assertCountEquals(3)
+        composeTestRule.onNodeWithTag("artist.detail").performScrollToNode(hasText("Recent album"))
+        composeTestRule.onAllNodesWithText("Absolution").onFirst().performClick()
+        composeTestRule.onNodeWithTag("artist.detail").performScrollToNode(hasTestTag("artist.albums"))
+        composeTestRule.onAllNodes(hasText("Album") and hasAnyAncestor(hasTestTag("artist.albums"))).assertCountEquals(2)
+        composeTestRule.onNodeWithText("Show all").performClick()
+        composeTestRule.onNodeWithText("Show less").assertExists()
         assertEquals("album", selectedAlbumId)
     }
 
@@ -87,7 +95,9 @@ class ArtistDetailsContentTest {
             }
         }
 
-        composeTestRule.onAllNodesWithTag("artist-detail-album-divider").assertCountEquals(2)
+        composeTestRule.onNodeWithTag("artist.detail").performScrollToNode(hasTestTag("artist.albums"))
+        composeTestRule.onAllNodes(hasText("Absolution") and hasAnyAncestor(hasTestTag("artist.albums"))).assertCountEquals(1)
+        composeTestRule.onNodeWithTag("artist-detail-album-divider").assertDoesNotExist()
     }
 
     @Test
@@ -122,10 +132,18 @@ class ArtistDetailsContentTest {
             }
         }
 
+        composeTestRule.onNodeWithTag("artist.detail").performScrollToNode(
+            androidx.compose.ui.test
+                .hasContentDescription("Artist options"),
+        )
         composeTestRule.onNodeWithContentDescription("Artist options").performClick()
         composeTestRule.onNodeWithText("Play next").performClick()
         assertEquals(listOf("first", "second"), nextIds)
 
+        composeTestRule.onNodeWithTag("artist.detail").performScrollToNode(
+            androidx.compose.ui.test
+                .hasContentDescription("Artist options"),
+        )
         composeTestRule.onNodeWithContentDescription("Artist options").performClick()
         composeTestRule.onNodeWithText("Add to playlist").performClick()
         assertEquals(listOf("first", "second"), playlistIds)

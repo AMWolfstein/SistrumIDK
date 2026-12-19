@@ -74,4 +74,34 @@ class ArtistArtworkMenuTest {
         compose.onNodeWithText("Play next").assertIsDisplayed()
         compose.onNodeWithTag("artistArtwork.edit").assertDoesNotExist()
     }
+
+    @Test
+    fun lightArtistActionsAndExpandedSongsUseTheExistingCallbacks() {
+        val actions = mutableListOf<String>()
+        val artist = LibraryArtist("a", "Singer")
+        val tracks = List(6) { LibraryTrack("$it", "Song $it", artist.name) }
+        compose.setContent {
+            SistrumTheme(themeMode = ThemeMode.Light) {
+                AnchoredPopupMenuHost(hazeState = null) {
+                    ArtistDetailsContent(
+                        uiState = ArtistDetailsUiState(artist, tracks = tracks, allArtists = listOf(artist)),
+                        listState = rememberLazyListState(),
+                        onBack = { actions += "back" },
+                        onShuffle = { actions += "shuffle" },
+                        onPlay = { actions += "play" },
+                        onTrackClick = { actions += it },
+                    )
+                }
+            }
+        }
+        compose.onNodeWithContentDescription("Shuffle").performClick()
+        compose.onNodeWithContentDescription("Play").performClick()
+        compose.onNodeWithText("Featured on").assertDoesNotExist()
+        compose.onNodeWithText("Fans might also like").assertDoesNotExist()
+        compose.onNodeWithText("Song 5").assertDoesNotExist()
+        compose.onNodeWithText("Show all").performClick()
+        compose.onNodeWithText("Song 5").performClick()
+        compose.onNodeWithContentDescription("Go back").performClick()
+        compose.runOnIdle { org.junit.Assert.assertEquals(listOf("shuffle", "play", "5", "back"), actions) }
+    }
 }

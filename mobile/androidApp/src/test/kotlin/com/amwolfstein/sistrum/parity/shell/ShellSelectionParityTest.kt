@@ -183,8 +183,6 @@ class ShellSelectionParityTest {
                                         artist = LibraryArtist("artist", "Artist"),
                                         albums = listOf(album),
                                         tracks = presentationTracks,
-                                        // The original artist page lists album rows; loose tracks stay playable and selectable.
-                                        albumlessTracks = presentationTracks,
                                     ),
                                 listState = rememberLazyListState(),
                                 onPlayNext = { actions += "next $it" },

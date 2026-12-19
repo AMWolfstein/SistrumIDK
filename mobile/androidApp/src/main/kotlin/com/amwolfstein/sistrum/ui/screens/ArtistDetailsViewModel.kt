@@ -20,12 +20,14 @@ data class ArtistDetailsUiState(
     val artist: LibraryArtist? = null,
     val albums: List<LibraryAlbum> = emptyList(),
     val tracks: List<LibraryTrack> = emptyList(),
-    /** Tracks with no album row; they close [tracks] and get their own rows. */
+    /** Tracks with no album row, retained as a playback group. */
     val albumlessTracks: List<LibraryTrack> = emptyList(),
     internal val allArtists: List<LibraryArtist> = emptyList(),
     internal val allAlbums: List<LibraryAlbum> = emptyList(),
     /** Desktop `artistDetails` membership, by artist ID. */
     internal val artistTrackIds: Map<String, Set<String>> = emptyMap(),
+    val loading: Boolean = false,
+    val failed: Boolean = false,
 )
 
 internal class ArtistDetailsViewModel(
@@ -44,12 +46,14 @@ internal class ArtistDetailsViewModel(
         local.state
             .map { snapshot ->
                 ArtistDetailsUiState(
+                    loading = snapshot == null,
+                    failed = snapshot?.failed == true,
                     tracks = snapshot?.tracks.orEmpty(),
                     allArtists = snapshot?.artists.orEmpty(),
                     allAlbums = snapshot?.albums.orEmpty(),
                     artistTrackIds = snapshot?.artistTrackIds.orEmpty(),
                 )
-            }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), ArtistDetailsUiState())
+            }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), ArtistDetailsUiState(loading = true))
 
     fun play(
         artistId: String,
@@ -94,11 +98,13 @@ internal fun artistDetailsUiStateFor(
     val credited = state.artistTrackIds[artistId]
     val artistTracks =
         state.tracks.filter { track ->
-            if (credited != null) track.id in credited else artistId in track.artistIds()
+            if (credited != null) track.id in credited else artistId in track.creditIds("artists")
         }
     val albumIds = artistTracks.mapNotNullTo(mutableSetOf()) { it.albumKey() }
     val page = groupedEntityPage(artistTracks, state.allAlbums.filter { it.id in albumIds })
     return ArtistDetailsUiState(
+        loading = state.loading,
+        failed = state.failed,
         artist = artist,
         albums = page.albums,
         tracks = page.tracks,
@@ -107,9 +113,9 @@ internal fun artistDetailsUiStateFor(
     )
 }
 
-private fun LibraryTrack.artistIds(): Set<String> =
+internal fun LibraryTrack.creditIds(key: String): Set<String> =
     metadataObject()
-        ?.get("artists")
+        ?.get(key)
         ?.let { it as? JsonArray }
         .orEmpty()
         .mapNotNull { value ->
