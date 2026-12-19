@@ -158,6 +158,7 @@ fun SistrumTheme(
     CompositionLocalProvider(
         LocalSistrumColors provides colors,
         LocalSistrumDarkTheme provides darkTheme,
+        LocalDetailTokens provides DetailTokens.forDarkTheme(darkTheme),
         LocalContentColor provides colors.textMain,
     ) {
         MaterialTheme(colorScheme = colorScheme, content = content)

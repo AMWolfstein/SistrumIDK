@@ -1,0 +1,628 @@
+{
+  "base": "HEAD",
+  "paths": [
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailColors.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailShapes.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailTokens.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailTypography.kt",
+    "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/SistrumTheme.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensionsTest.kt",
+    "mobile/androidApp/src/test/kotlin/com/amwolfstein/sistrum/ui/theme/DetailTokensTest.kt"
+  ],
+  "policy": "Advisory candidates only; reviewer verifies with CGC/compiler/tests; confirmed debt via knowledge command. No score or autofix.",
+  "results": {
+    "kotlin": {
+      "after_count": 76,
+      "before_count": 1,
+      "new": [
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::16",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::17",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::18",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::19",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::20",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::21",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::22",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::23",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::24",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::25",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::26",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::28",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::29",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::30",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::31",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::32",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::33",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::34",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::35",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::36",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::37",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::38",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::39",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::40",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::41",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::42",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::45",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::46",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::48",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::49",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::50",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::51",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::53",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::54",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::55",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::56",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::57",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::58",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::59",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::60",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::61",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::62",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::63",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::64",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::65",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::66",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::67",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::68",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::70",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::71",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::72",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::73",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::74",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::75",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::76",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::77",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::78",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::79",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::81",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::82",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::83",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::84",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::85",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/ArtistDimensions.kt::ktlint_violation::86",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::10",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::11",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::13",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::14",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::15",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::16",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::17",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::7",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::8",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailIcons.kt::ktlint_violation::9",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        },
+        {
+          "confidence": "medium",
+          "detector": "ktlint_violation",
+          "file": "mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailShapes.kt",
+          "id": "ktlint_violation::mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/DetailShapes.kt::ktlint_violation::12",
+          "summary": "Property name should use the screaming snake case notation when the value can not be changed (cannot be auto-corrected)",
+          "tier": 2
+        }
+      ],
+      "no_longer_reported": [],
+      "persistent_count": 1,
+      "status": "OK"
+    }
+  },
+  "scope": "affected_directories",
+  "status": "OK"
+}

@@ -1,0 +1,14 @@
+Task: M004-T003
+Reviewer: Anubis
+Snapshot: 586f8d0619ba0af047fce627a1a68093135dd49d221249b8572ee2e29c1ae5e4
+Findings: []
+Notes: The fingerprint matches on UI-upgrade. I checked more than 12 Mornye values in a fresh extraction. adaptive_layout.dart:243-263,371-391 confirms the 390 shortest-side baseline, general and album scale clamps, the 20 dp mobile margin, and the album tile and shelf height formulas with clamped text scale. mornye_artist_header.dart:359-375,448-458 and artist_screen_widgets.dart:183-237 confirm width × 0.76 clamped to 240–340, the 94 dp height budget, 16 + 74 dp rendered action block, and 50/74/24 dp control geometry. The track pager uses 64 dp per row, while the action row is 74 dp. artist_screen_widgets.dart:855-878,1000-1064,1289-1321 and artist_featured_album_card.dart:95-119 confirm 48 dp covers and 12 dp track gap, 24/12 dp heading rhythm, shelf pitch and overflow, and featured padding 20/28/20/0 with a 96 dp cover. The calculation code is plain Kotlin and takes window or content dimensions as inputs.
+
+BitChord Theme.kt:23-95 and ArtworkPalette.kt:117-125,326-418 support the semantic colors, nine type metrics, and the seeded and fallback palette rules for both Light and Dark. The 24/12/10/7/8 dp radii and 0.607 smoothing trace to DetailScreen.kt, Common.kt and ContinuousCornerShape.kt. BitChord uses ordinary rounded shapes for its shelf and track covers. T003 applies the requested shared continuous shape treatment with those radii, so device outline parity remains unverified. The Kotlin HSL conversion follows the same palette rules, with BitChord using AndroidX 8-bit conversions. The fallback citation in T003-notes.md should point to ArtworkPalette.kt:117-125. This does not affect the implementation.
+
+DetailTypography sets no fontFamily on its nine custom styles, and tests assert that contract. No font resource, SF Pro file or SF Symbols import/dependency was added. Back uses the existing MaterialSymbols.ChevronLeft. The sole edit to existing Kotlin code provides LocalDetailTokens from SistrumTheme's existing darkTheme value. No screen reads the new tokens. The extra artist-scope-from-screenshots.md is a scope document.
+
+The root and APK NOTICES are byte-identical. The BitChord archive LICENSE names GPL v3. Mornye's LICENSE, COPYING and NOTICE confirm LGPL-3.0-only with GPL v3 terms and the 2026 zarzet attribution. Haze's cached 2.3.0 POM confirms Apache-2.0. The added entries match those sources. The bundled Apache license text remains a later distribution item recorded in T002.
+
+No existing test file changed. The two new suites add 10 and 7 tests. The counts are 1,220 unit and 383 device, from 1,203 unit and 383 device at HEAD. Both existing unit XML reports contain 168 suites and 1,220 tests with zero failures, errors or skips. I did not rerun Gradle or verify rendering on a device.
+Verdict: PASS

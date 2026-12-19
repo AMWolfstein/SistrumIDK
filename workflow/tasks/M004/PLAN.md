@@ -23,7 +23,7 @@ Mission objective: replace the Sistrum UI with a BitChord-based UI. Current scop
   - Steps: verify Haze 2.3.0 coordinates, glass and blur API and build requirements against the current toolchain; add only the required dependencies; verify compile. If an unrelated toolchain upgrade is required, stop and report the blocker.
   - Tests: build and both unit suites.
   - Acceptance: dependency set documented; app compiles with Haze glass and blur available.
-- [ ] T003 — Theme and design tokens
+- [x] T003 — Theme and design tokens
   - Depends on: T001.
   - Files: new shared theme/token files under `ui/` (colors, typography, shapes, icons, Artist dimensions).
   - Steps: transfer only the BitChord theme elements the Artist screen needs; centralize Mornye Artist dimensions with relative, responsive calculation in dp/sp; support Light and Dark with the existing system-theme behavior.

@@ -12,6 +12,29 @@ are retained as attribution for ported code and to keep third-party notices
 intact.
 
 
+BitChord - https://github.com/kushagrasinghx/BitChord
+BitChord is licensed under GPL-3.0 (see the BitChord reference LICENSE).
+Sistrum's shared detail tokens in mobile/androidApp/src/main/kotlin/com/amwolfstein/sistrum/ui/theme/
+adapt BitChord's theme colors, artwork palette, typography scale, continuous
+corner shapes and glass/control appearance values. BitChord's LiquidGlass.kt
+integration was itself adapted from EchoMusicApp/Echo-Music (GPL-3.0); its
+appearance values informed the glass tokens, with no Kyant0/backdrop or Echo
+source copied. Sistrum is GPL-3.0.
+
+Mornye - https://github.com/mornyeapp/Mornye
+Copyright 2026 zarzet; LGPL-3.0-only (with incorporated GPL-3.0 terms; see
+Mornye LICENSE, COPYING and NOTICE). Artist screen layout dimensions and
+responsive formulas adapt Mornye's mobile online Artist screen source; no
+Flutter file was copied and this attribution does not imply endorsement.
+
+Haze 2.3.0 - https://github.com/chrisbanes/haze/
+Copyright 2024-2026 Christopher Banes and the Haze project contributors.
+Licensed under the Apache License, Version 2.0
+(https://www.apache.org/licenses/LICENSE-2.0). Haze provides the blur and glass
+rendering (dev.chrisbanes.haze:haze, haze-blur, haze-blur-materials and
+haze-glass 2.3.0). Upstream Haze 2.3.0 ships no NOTICE file.
+
+
 SFBAudioEngine 0.14.0 — https://github.com/sbooth/SFBAudioEngine
 Copyright Stephen F. Booth and contributors; MIT license. The macOS audio
 framework and its codec framework dependencies are generated locally by the
